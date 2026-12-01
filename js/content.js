@@ -21,7 +21,7 @@ window.BIRTHDAY = {
   unlockAt: "2026-12-09T00:00:00+05:30",
 
   // Secret code she types to open it. Leave "" for no code.
-  passcode: "579423",
+  passcode: "",
   passcodeHint: "Hint: ask the person who sent you this link 😉",
 
   candles: 5,               // candles on the cake (1–7 looks best)
