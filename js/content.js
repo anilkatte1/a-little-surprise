@@ -194,7 +194,8 @@ window.BIRTHDAY = {
 
   // "How well do you know me?" quiz. "answer" is the number of the right option (0 = first).
   quiz: [
-    { q: "What do I always order?", options: ["Pizza", "Biryani", "Momos", "Whatever you're having"], answer: 1 },
+    { q: "What is my lucky number?", options: ["7", "21", "57", "99"], answer: 2 },
+    { q: "What do I order when we go out to eat?", options: ["Pizza", "Biryani", "Whatever Pradnya likes — the same food 😄", "Momos"], answer: 2 },
     { q: "Who is always late?", options: ["Me", "You", "Both of us", "We don't talk about it"], answer: 1 },
     { q: "Who said sorry first after our last fight?", options: ["Me, obviously", "You", "Nobody — we just forgot", "The cat"], answer: 0 },
     { q: "My favourite thing about you?", options: ["Your laugh", "Your kindness", "Your craziness", "All of the above"], answer: 3 },
